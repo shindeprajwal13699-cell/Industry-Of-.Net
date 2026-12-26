@@ -22,5 +22,14 @@ using Inheritance_Class_Libraries;
     //used the overriden displayProductInfo() function from derived class as we have base class ref has been assigned with derived
     // class object and also base class function has been marked as virtual
         p2.DisplayProductInfo();
+
+    //Method Hiding concept with New keyword : when there is Parent class reference variable assigned with child class object
+    //then in that case parent class method is being called for whatever the method is being marked virtual parent class and new in child class with
+    //same method name with same signature
+         p2.print();
+
+         ElectronicProduct p3 = new ElectronicProduct();
+         
+
     }
 }
